@@ -1,0 +1,53 @@
+    # =========================
+# Python
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# virtual environments
+myenv/
+venv/
+.env/
+
+# =========================
+# Docker
+# =========================
+*.tar
+*.log
+
+# (optional - only if you export images locally)
+*.tar
+
+# =========================
+# Frontend (VERY IMPORTANT)
+# =========================
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+# =========================
+# IDEs
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Environment variables
+# =========================
+.env
+.env.*
+
+# =========================
+# Database (if you ever add local sqlite)
+# =========================
+*.sqlite
+*.db
